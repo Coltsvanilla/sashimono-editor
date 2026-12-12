@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Sashimono Editor
+Name[ja]=指物エディタ
+GenericName=Text Editor
+GenericName[ja]=テキストエディタ
+Comment=Simple tabbed text editor with Japanese encodings
+Comment[ja]=タブつきのかんたんなテキストエディタ(Shift_JIS・EUC-JP にも対応)
+Exec=sashimono-editor %F
+Icon=sashimono-editor
+Terminal=false
+Categories=Utility;TextEditor;
+MimeType=text/plain;text/markdown;text/x-log;text/csv;text/x-csrc;text/x-chdr;text/x-python;text/x-shellscript;application/x-shellscript;application/json;application/xml;text/xml;
